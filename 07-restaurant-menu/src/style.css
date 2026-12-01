@@ -170,3 +170,30 @@ footer {
   font-size: 13px;
 }
 
+@media (max-width: 520px) {
+  .header {
+    padding: 18px 5%;
+  }
+
+  .intro {
+    padding-top: 35px;
+  }
+
+  .filter-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card img {
+    height: 190px;
+  }
+}
