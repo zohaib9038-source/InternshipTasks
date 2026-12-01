@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Burger",
+    "price": 650,
+    "category": "Fast Food",
+    "image": "/images/burger.svg",
+    "description": "Juicy grilled patty with fresh vegetables."
+  },
+  {
+    "id": 2,
+    "name": "Margherita Pizza",
+    "price": 1200,
+    "category": "Fast Food",
+    "image": "/images/pizza.svg",
+    "description": "Cheese, tomato and fresh basil."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Biryani",
+    "price": 450,
+    "category": "Pakistani",
+    "image": "/images/biryani.svg",
+    "description": "Aromatic rice with tender chicken."
+  },
+  {
+    "id": 4,
+    "name": "Chicken Karahi",
+    "price": 950,
+    "category": "Pakistani",
+    "image": "/images/karahi.svg",
+    "description": "Traditional karahi with rich spices."
+  },
+  {
+    "id": 5,
+    "name": "Chocolate Cake",
+    "price": 380,
+    "category": "Desserts",
+    "image": "/images/cake.svg",
+    "description": "Soft chocolate cake with cocoa."
+  },
+  {
+    "id": 6,
+    "name": "Ice Cream",
+    "price": 250,
+    "category": "Desserts",
+    "image": "/images/icecream.svg",
+    "description": "Creamy vanilla ice cream."
+  }
+]
