@@ -116,21 +116,40 @@ Configure SPA fallback or rewrite rules so direct navigation to `/menu` and `/re
 
 Enable HTTPS for the deployed website.
 
+
 ## Lighthouse Quality Review
 
-The project is evaluated using Google Lighthouse.
+The project was tested using Google Lighthouse on the production build.
 
-Required quality targets:
+### Lighthouse Results
 
-| Category | Target |
-|---|---:|
-| Performance | 95 or higher |
-| Accessibility | 90 or higher |
-| Best Practices | 90 or higher |
+Category            Required Score        Achieved Score 
 
-Performance optimization, accessibility checks and browser best-practice improvements are part of the project quality review.
+ Performance             95+                 99 
+ Accessibility           90+                 91 
+Best Practices           90+                 96 
 
-Record the final Lighthouse scores after running an audit on the deployed production website.
+### Review Summary
+
+**Performance**
+- Optimized the website to improve loading speed.
+- Tested the production build using Lighthouse.
+- Achieved a Performance score of 99.
+
+**Accessibility**
+- Checked website accessibility using Lighthouse.
+- Reviewed page elements and text contrast.
+- Achieved an Accessibility score of 91.
+
+**Best Practices**
+- Added a Content Security Policy (CSP) meta tag.
+- Restricted JavaScript to trusted same-origin sources.
+- Reviewed browser security practices.
+- Achieved a Best Practices score of 96.
+
+### Conclusion
+
+The project achieved the required Lighthouse targets for Performance, Accessibility and Best Practices based on the recorded audit results.
 
 ## Security Review
 
