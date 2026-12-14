@@ -4,7 +4,7 @@
     "name": "Classic Burger",
     "price": 650,
     "category": "Fast Food",
-    "image": "/images/burger.svg",
+    "image": "images/burger.svg",
     "description": "Juicy grilled patty with fresh vegetables."
   },
   {
@@ -12,7 +12,7 @@
     "name": "Margherita Pizza",
     "price": 1200,
     "category": "Fast Food",
-    "image": "/images/pizza.svg",
+    "image": "images/pizza.svg",
     "description": "Cheese, tomato and fresh basil."
   },
   {
@@ -20,7 +20,7 @@
     "name": "Chicken Biryani",
     "price": 450,
     "category": "Pakistani",
-    "image": "/images/biryani.svg",
+    "image": "images/biryani.svg",
     "description": "Aromatic rice with tender chicken."
   },
   {
@@ -36,7 +36,7 @@
     "name": "Chocolate Cake",
     "price": 380,
     "category": "Desserts",
-    "image": "/images/cake.svg",
+    "image": "images/cake.svg",
     "description": "Soft chocolate cake with cocoa."
   },
   {
@@ -44,7 +44,7 @@
     "name": "Ice Cream",
     "price": 250,
     "category": "Desserts",
-    "image": "/images/icecream.svg",
+    "image": "images/icecream.svg",
     "description": "Creamy vanilla ice cream."
   }
 ]
