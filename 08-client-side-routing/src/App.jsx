@@ -1,5 +1,8 @@
 
 import { useEffect, useState } from "react";
+const BASE_PATH = import.meta.env.BASE_URL;
+
+console.log("BASE_PATH:", BASE_PATH);
 import {
   BrowserRouter,
   Link,
@@ -8,7 +11,7 @@ import {
   useLocation,
 } from "react-router-dom";
 
-const BASE_PATH = import.meta.env.BASE_URL;
+
 
 function MenuPage() {
   const [items, setItems] = useState([]);
@@ -33,6 +36,7 @@ function MenuPage() {
 
   return (
     <main className="container page-enter">
+
       <section className="intro">
         <p className="eyebrow">OUR MENU</p>
         <h1>Good food, good mood.</h1>
